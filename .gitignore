@@ -1,0 +1,31 @@
+# ---- Xilinx Vivado ----
+*.jou
+*.log
+*.str
+.Xil/
+*.cache/
+*.hw/
+*.ip_user_files/
+*.runs/
+*.sim/
+*.gen/
+*.srcs/*.srcs/
+webtalk*.log
+webtalk*.jou
+vivado*.backup.log
+vivado*.backup.jou
+usage_statistics_webtalk.html
+usage_statistics_webtalk.xml
+fsm_encoding.os
+*.wdb
+
+# ---- Icarus / Verilator (optional local sim) ----
+*.vcd
+*.vvp
+obj_dir/
+sim_build/
+
+# ---- OS / editor cruft ----
+.DS_Store
+Thumbs.db
+*.swp
